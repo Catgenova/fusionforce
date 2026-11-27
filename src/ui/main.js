@@ -30,7 +30,7 @@ function bootApp() {
     if (next.sound) sfx.tap();
   } }, settings.sound ? '🔊' : '🔇');
   app.append(
-    h('header', { class: 'topbar' }, h('h1', {}, 'Creature Collector'), h('span', { class: 'ver' }, `${SPECIES.length} species · ${partCount()} parts${getRenderStyle() !== 'classic' ? ` · ${getRenderStyle()} style` : ''}`), soundBtn),
+    h('header', { class: 'topbar' }, h('h1', {}, 'Fusion Force'), h('span', { class: 'ver' }, `${SPECIES.length} species · ${partCount()} parts${getRenderStyle() !== 'classic' ? ` · ${getRenderStyle()} style` : ''}`), soundBtn),
     main,
   );
   document.addEventListener('click', (e) => { if (e.target.closest('button') && !e.target.closest('.sound')) sfx.tap(); }, { capture: true });

@@ -1,10 +1,39 @@
-# Creature Collector
+# Fusion Force
 
 A mobile-first HTML creature battler with procedural monster fusion. No
 dependencies; the whole game ships as a single `index.html`.
 
-**Play it:** https://catgenova.github.io/Creaturecollector/ (GitHub Pages,
+**Play it:** https://catgenova.github.io/Creaturecollector/ today (GitHub Pages,
 deployed from `main` on every push). Or open `index.html` locally.
+
+The game is moving to **https://pere.games/fusionforce/**. Nothing in the code
+has to change for that — every path it loads is relative, so it runs unchanged
+at any origin or subpath. Two things outside this repo do:
+
+1. **Rename this repository to `fusionforce`.** A GitHub Pages project site is
+   served at `<domain>/<repository>/`, so the repository name *is* the path.
+   GitHub redirects the old URL afterwards.
+2. **Point `pere.games` at the `Catgenova.github.io` repository**, by adding a
+   `CNAME` file there containing `pere.games` and the DNS records below. The
+   apex domain belongs to the user site; every project repository then serves
+   under it automatically. A `CNAME` in *this* repository would instead claim
+   the whole apex for this one game.
+
+DNS at the registrar, for the apex:
+
+| Type | Name | Value |
+|---|---|---|
+| A | `@` | `185.199.108.153` |
+| A | `@` | `185.199.109.153` |
+| A | `@` | `185.199.110.153` |
+| A | `@` | `185.199.111.153` |
+| AAAA | `@` | `2606:50c0:8000::153`, `…8001::153`, `…8002::153`, `…8003::153` |
+| CNAME | `www` | `catgenova.github.io.` |
+
+Saves live under `creaturecollector.*` keys in `localStorage` and keep that
+name through the rename: changing it would wipe the save of anyone still
+playing at the old address. `localStorage` is per-origin, so saves do not
+follow the game to a new domain in any case.
 
 ## Status
 

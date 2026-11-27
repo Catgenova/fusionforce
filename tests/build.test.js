@@ -5,7 +5,7 @@ import { bundle, topLevelNames, squeeze } from '../build.js';
 test('bundle produces a self-contained page', () => {
   const { html, modules } = bundle();
   assert.ok(modules.length > 10);
-  assert.ok(html.includes('<title>Creature Collector</title>'));
+  assert.ok(html.includes('<title>Fusion Force</title>'));
   assert.ok(!/^\s*import\s/m.test(html), 'import left in bundle');
   assert.ok(!/^\s*export\s/m.test(html), 'export left in bundle');
   assert.ok(!html.includes('<!--STYLES-->') && !html.includes('<!--SCRIPT-->'));

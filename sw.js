@@ -1,6 +1,6 @@
 // Offline shell for the installed app: the page is fetched network-first and kept as a fallback, so an update
 // shows on the next online load and the game still opens with no signal. Nothing else is intercepted.
-const CACHE = 'creaturecollector-v1';
+const CACHE = 'fusionforce-v1';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => Promise.all(SHELL.map((u) => c.add(u).catch(() => null)))).then(() => self.skipWaiting()));

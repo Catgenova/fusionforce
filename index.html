@@ -7,12 +7,12 @@
 <meta name="theme-color" content="#12131a">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Creatures">
+<meta name="apple-mobile-web-app-title" content="Fusion Force">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<title>Creature Collector</title>
+<title>Fusion Force</title>
 <style>
 /*
  * Two themes, one set of tokens. `guide` is the default: a naturalist's plate book worked on a dark ground,
@@ -720,7 +720,7 @@ html[data-contrast="high"]:not([data-theme="slate"]) {
 </style>
 </head>
 <body>
-<div id="app"><div class="boot"><div class="boot-mark">✦</div><b>Creature Collector</b><span>waking the creatures…</span><noscript>This game needs JavaScript.</noscript></div></div>
+<div id="app"><div class="boot"><div class="boot-mark">✦</div><b>Fusion Force</b><span>waking the creatures…</span><noscript>This game needs JavaScript.</noscript></div></div>
 <script>
 "use strict";
 (() => {
@@ -28468,7 +28468,7 @@ soundBtn.textContent = next.sound ? '🔊' : '🔇';
 if (next.sound) sfx.tap();
 } }, settings.sound ? '🔊' : '🔇');
 app.append(
-h('header', { class: 'topbar' }, h('h1', {}, 'Creature Collector'), h('span', { class: 'ver' }, `${SPECIES.length} species · ${partCount()} parts${getRenderStyle() !== 'classic' ? ` · ${getRenderStyle()} style` : ''}`), soundBtn),
+h('header', { class: 'topbar' }, h('h1', {}, 'Fusion Force'), h('span', { class: 'ver' }, `${SPECIES.length} species · ${partCount()} parts${getRenderStyle() !== 'classic' ? ` · ${getRenderStyle()} style` : ''}`), soundBtn),
 main,
 );
 document.addEventListener('click', (e) => { if (e.target.closest('button') && !e.target.closest('.sound')) sfx.tap(); }, { capture: true });

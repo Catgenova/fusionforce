@@ -1,5 +1,5 @@
 {
-  "name": "creaturecollector",
+  "name": "fusionforce",
   "version": "0.6.0",
   "private": true,
   "description": "A mobile-first HTML creature battler with procedural monster fusion. Zero dependencies.",

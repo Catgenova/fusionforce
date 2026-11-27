@@ -274,7 +274,7 @@ body::after{content:'';position:fixed;inset:0;background-image:${grain};opacity:
   display:flex;align-items:center;justify-content:center;font-weight:600}
 .notes li>span>b{display:block;color:var(--ember);letter-spacing:.13em;text-transform:uppercase;font-size:9px;font-weight:600;margin-bottom:2px}
 </style></head><body>
-<div class="title"><h1>Creature Collector — theme study 1: <i>Field Guide</i>, ${P.name}</h1>
+<div class="title"><h1>Fusion Force — theme study 1: <i>Field Guide</i>, ${P.name}</h1>
 <p>A mezzotint is engraved the other way round from a line plate: the ground starts black and the engraver works
 up into the light. That is the logic here — light is emphasis, not decoration, and it does the job the paper
 version had to spend an accent colour on. Drawn with the game’s own renderer and its own species, stats, moves
@@ -286,7 +286,7 @@ and prices.</p></div>
   <div class="screen-wrap">
     <b class="mk" style="top:150px">1</b><b class="mk" style="top:500px">2</b><b class="mk" style="top:566px">3</b>
     <div class="screen">
-    <div class="runhead"><span>Creature Collector</span><span>·</span><span>Reptilia</span><span class="folio">551</span></div>
+    <div class="runhead"><span>Fusion Force</span><span>·</span><span>Reptilia</span><span class="folio">551</span></div>
     <div class="swell"></div>
     ${frame('plate', `<div class="art">${art('phantomsnapper', 'guide:1', 250, 'right', 3)}</div>
       <p class="caption">Drawn from the specimen taken at Heather Downs, at the third stage of its growth.</p>`)}

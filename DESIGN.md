@@ -1,4 +1,4 @@
-# Creature Collector — design notes
+# Fusion Force — design notes
 
 A mobile-first HTML creature battler in the Pokémon mould, with procedural monster
 fusion as the core progression system. Zero dependencies. Ships as one `index.html`.
@@ -1740,6 +1740,11 @@ its entries as usual, so `Speed is 2x in Harsh Sun` needs no hand-writing.
 The game had one switch (a speaker in the header) and one save (a single
 `creaturecollector.save` key), which is thin for something with this many
 screens.
+
+The storage keys keep the `creaturecollector.` prefix now that the game is
+called Fusion Force. They are not user-visible, and renaming them would read
+as a wiped save to anyone still playing at the old address; `localStorage` is
+per-origin, so a move to a new domain starts fresh regardless.
 
 **Settings** live in their own key, apart from the save, because they belong to
 the person playing rather than to a journey: sound on or off, battle speed
